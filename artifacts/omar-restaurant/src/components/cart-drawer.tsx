@@ -18,9 +18,26 @@ export function CartDrawer() {
   
   const [customerName, setCustomerName] = useState("");
   const [phone, setPhone] = useState("");
+  const [phoneError, setPhoneError] = useState("");
   const [address, setAddress] = useState("");
   const [notes, setNotes] = useState("");
-  
+
+  const isValidJordanianPhone = (num: string) => /^07[789]\d{7}$/.test(num.trim());
+
+  const handlePhoneChange = (value: string) => {
+    const digits = value.replace(/[^\d]/g, "").slice(0, 10);
+    setPhone(digits);
+    if (digits.length === 0) {
+      setPhoneError("");
+    } else if (digits.length < 10) {
+      setPhoneError("رقم الهاتف يجب أن يحتوي على 10 أرقام");
+    } else if (!isValidJordanianPhone(digits)) {
+      setPhoneError("يرجى إدخال رقم هاتف أردني صحيح يبدأ بـ 077 أو 078 أو 079");
+    } else {
+      setPhoneError("");
+    }
+  };
+
   if (!isCartOpen) return null;
 
   const handleSendOrder = () => {
@@ -30,7 +47,11 @@ export function CartDrawer() {
       return;
     }
     if (!phone) {
-      alert("الرجاء إدخال رقم الهاتف");
+      setPhoneError("الرجاء إدخال رقم الهاتف");
+      return;
+    }
+    if (!isValidJordanianPhone(phone)) {
+      setPhoneError("يرجى إدخال رقم هاتف أردني صحيح (10 أرقام يبدأ بـ 077/078/079)");
       return;
     }
     if (orderType === "delivery" && !address) {
@@ -69,6 +90,11 @@ export function CartDrawer() {
     window.open(whatsappUrl, "_blank");
     clearCart();
     setIsCartOpen(false);
+    setCustomerName("");
+    setPhone("");
+    setPhoneError("");
+    setAddress("");
+    setNotes("");
   };
 
   return (
@@ -191,14 +217,32 @@ export function CartDrawer() {
 
                 <div>
                   <label className="block text-xs font-bold text-muted-foreground mb-1 ms-1">رقم الهاتف <span className="text-destructive">*</span></label>
-                  <input 
-                    type="tel" 
-                    value={phone}
-                    onChange={(e) => setPhone(e.target.value)}
-                    className="w-full bg-card border border-border rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-all"
-                    placeholder="07XXXXXXXX"
-                    dir="ltr"
-                  />
+                  <div className="relative">
+                    <input
+                      type="tel"
+                      value={phone}
+                      onChange={(e) => handlePhoneChange(e.target.value)}
+                      className={`w-full bg-card border rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 transition-all dir-ltr text-left tracking-widest font-mono ${
+                        phoneError
+                          ? "border-destructive focus:ring-destructive/30 focus:border-destructive"
+                          : phone.length === 10 && !phoneError
+                          ? "border-green-500 focus:ring-green-500/30 focus:border-green-500"
+                          : "border-border focus:ring-primary focus:border-primary"
+                      }`}
+                      placeholder="07XXXXXXXX"
+                      dir="ltr"
+                      maxLength={10}
+                      inputMode="numeric"
+                    />
+                    {phone.length === 10 && !phoneError && (
+                      <span className="absolute left-3 top-1/2 -translate-y-1/2 text-green-500 text-lg">✓</span>
+                    )}
+                  </div>
+                  {phoneError ? (
+                    <p className="text-destructive text-xs mt-1 ms-1">{phoneError}</p>
+                  ) : phone.length > 0 && phone.length < 10 ? (
+                    <p className="text-muted-foreground text-xs mt-1 ms-1">{phone.length}/10 أرقام</p>
+                  ) : null}
                 </div>
 
                 {orderType === "delivery" && (
