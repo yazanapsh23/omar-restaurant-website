@@ -17,6 +17,7 @@ export function CartDrawer() {
   } = useCart();
   
   const [customerName, setCustomerName] = useState("");
+  const [phone, setPhone] = useState("");
   const [address, setAddress] = useState("");
   const [notes, setNotes] = useState("");
   
@@ -26,6 +27,10 @@ export function CartDrawer() {
     if (items.length === 0) return;
     if (!customerName) {
       alert("الرجاء إدخال الاسم");
+      return;
+    }
+    if (!phone) {
+      alert("الرجاء إدخال رقم الهاتف");
       return;
     }
     if (orderType === "delivery" && !address) {
@@ -38,7 +43,8 @@ export function CartDrawer() {
     let message = `*طلب جديد #${orderId}*\n`;
     message += `------------------------\n`;
     message += `الاسم: ${customerName}\n`;
-    message += `نوع الطلب: ${orderType === "delivery" ? "توصيل 🛵" : "استلام من المطعم 🚶‍♂️"}\n`;
+    message += `الهاتف: ${phone}\n`;
+    message += `نوع الطلب: ${orderType === "delivery" ? "توصيل" : "استلام من المطعم"}\n`;
     
     if (orderType === "delivery") {
       message += `العنوان: ${address}\n`;
@@ -180,6 +186,18 @@ export function CartDrawer() {
                     onChange={(e) => setCustomerName(e.target.value)}
                     className="w-full bg-card border border-border rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-all"
                     placeholder="أدخل اسمك"
+                  />
+                </div>
+
+                <div>
+                  <label className="block text-xs font-bold text-muted-foreground mb-1 ms-1">رقم الهاتف <span className="text-destructive">*</span></label>
+                  <input 
+                    type="tel" 
+                    value={phone}
+                    onChange={(e) => setPhone(e.target.value)}
+                    className="w-full bg-card border border-border rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-all"
+                    placeholder="07XXXXXXXX"
+                    dir="ltr"
                   />
                 </div>
 

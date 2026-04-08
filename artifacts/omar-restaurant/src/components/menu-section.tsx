@@ -53,9 +53,14 @@ export function MenuSection() {
                 className="bg-card rounded-2xl p-6 border border-card-border shadow-sm hover:shadow-md transition-all duration-300 hover:border-primary/20 group flex flex-col justify-between h-full"
               >
                 <div className="flex justify-between items-start mb-4">
-                  <h4 className="text-xl font-bold text-foreground group-hover:text-primary transition-colors">
-                    {item.name}
-                  </h4>
+                  <div>
+                    <h4 className="text-xl font-bold text-foreground group-hover:text-primary transition-colors">
+                      {item.name}
+                    </h4>
+                    {item.description && (
+                      <p className="text-xs text-muted-foreground mt-1 leading-relaxed">{item.description}</p>
+                    )}
+                  </div>
                   <span className="text-lg font-black text-secondary whitespace-nowrap ms-4">
                     {item.price.toFixed(2)} د.أ
                   </span>

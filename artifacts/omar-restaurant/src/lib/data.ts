@@ -3,48 +3,106 @@ export type MenuItem = {
   name: string;
   price: number;
   category: string;
+  description?: string;
 };
 
 export const menuCategories = [
   { id: "shawarma", name: "شاورما" },
   { id: "snack", name: "سناك" },
+  { id: "zawati", name: "وجبات الذوات" },
   { id: "broasted", name: "بروستد" },
-  { id: "sides", name: "أطباق جانبية" },
+  { id: "grilled", name: "جاج مشوي" },
+  { id: "falaayat", name: "قلايات" },
+  { id: "hummus", name: "حمص وفول" },
+  { id: "pastries", name: "معجنات" },
+  { id: "drinks", name: "مشروبات" },
+  { id: "extras", name: "إضافات" },
 ];
 
 export const menuData: MenuItem[] = [
-  // Shawarma
-  { id: "sh-1", name: "ساندويش صغير", price: 0.60, category: "shawarma" },
-  { id: "sh-2", name: "ساندويش كبير", price: 1.10, category: "shawarma" },
-  { id: "sh-3", name: "ساندويش زواتي", price: 1.25, category: "shawarma" },
-  { id: "sh-4", name: "ساندويش فرنسي", price: 1.35, category: "shawarma" },
-  { id: "sh-5", name: "وجبة عادي", price: 2.00, category: "shawarma" },
-  { id: "sh-6", name: "وجبة سوبر", price: 2.60, category: "shawarma" },
-  { id: "sh-7", name: "وجبة دبل", price: 3.00, category: "shawarma" },
-  { id: "sh-8", name: "وجبة إيطالي", price: 3.50, category: "shawarma" },
-  { id: "sh-9", name: "وجبة تريل", price: 4.00, category: "shawarma" },
-  { id: "sh-10", name: "وجبة اكسترا", price: 6.00, category: "shawarma" },
-  { id: "sh-11", name: "وجبة عائلي", price: 9.00, category: "shawarma" },
+  // ── شاورما ──
+  { id: "sh-1",  name: "ساندويش صغير",   price: 0.60, category: "shawarma" },
+  { id: "sh-2",  name: "ساندويش كبير",   price: 1.10, category: "shawarma" },
+  { id: "sh-3",  name: "ساندويش زواتي",  price: 1.25, category: "shawarma" },
+  { id: "sh-4",  name: "ساندويش فرنسي",  price: 1.35, category: "shawarma" },
+  { id: "sh-5",  name: "وجبة عادي",      price: 2.00, category: "shawarma" },
+  { id: "sh-6",  name: "وجبة سوبر",      price: 2.60, category: "shawarma" },
+  { id: "sh-7",  name: "وجبة دبل",       price: 3.00, category: "shawarma" },
+  { id: "sh-8",  name: "وجبة حلبي",      price: 3.50, category: "shawarma" },
+  { id: "sh-9",  name: "وجبة إيطالي",    price: 3.50, category: "shawarma" },
+  { id: "sh-10", name: "وجبة ربل",       price: 4.00, category: "shawarma" },
+  { id: "sh-11", name: "وجبة اكسترا",    price: 6.00, category: "shawarma" },
+  { id: "sh-12", name: "وجبة عائلي",     price: 9.00, category: "shawarma" },
 
-  // Snack
-  { id: "sn-1", name: "ساندويش زنجر", price: 1.40, category: "snack" },
-  { id: "sn-2", name: "وجبة زنجر", price: 2.00, category: "snack" },
-  { id: "sn-3", name: "ساندويش فاهيتا", price: 1.40, category: "snack" },
-  { id: "sn-4", name: "وجبة فاهيتا", price: 2.00, category: "snack" },
+  // ── سناك ──
+  { id: "sn-1", name: "ساندويش زنجر",     price: 1.40, category: "snack" },
+  { id: "sn-2", name: "وجبة زنجر",        price: 2.00, category: "snack" },
+  { id: "sn-3", name: "ساندويش فاهيتا",   price: 1.40, category: "snack" },
+  { id: "sn-4", name: "وجبة فاهيتا",      price: 2.00, category: "snack" },
   { id: "sn-5", name: "ساندويش برغر لحم", price: 1.00, category: "snack" },
-  { id: "sn-6", name: "وجبة برغر لحم", price: 1.75, category: "snack" },
+  { id: "sn-6", name: "وجبة برغر لحم",    price: 2.00, category: "snack" },
+  { id: "sn-7", name: "ساندويش اسكالوب",  price: 1.00, category: "snack" },
+  { id: "sn-8", name: "وجبة اسكالوب",     price: 1.75, category: "snack" },
 
-  // Broasted
-  { id: "br-1", name: "بروستد 4 قطع", price: 2.75, category: "broasted" },
-  { id: "br-2", name: "بروستد 8 قطع", price: 5.00, category: "broasted" },
-  { id: "br-3", name: "بروستد 12 قطع", price: 7.75, category: "broasted" },
-  { id: "br-4", name: "بروستد 16 قطع", price: 10.00, category: "broasted" },
+  // ── وجبات الذوات المميزة ──
+  { id: "zw-1", name: "وجبة زواتي عادي", price: 2.25, category: "zawati" },
+  { id: "zw-2", name: "وجبة زواتي دبل",  price: 3.50, category: "zawati" },
 
-  // Sides
-  { id: "sd-1", name: "ساندويش فلافل", price: 0.40, category: "sides" },
-  { id: "sd-2", name: "حمص", price: 0.75, category: "sides" },
-  { id: "sd-3", name: "فول", price: 0.75, category: "sides" },
-  { id: "sd-4", name: "كبدة", price: 1.50, category: "sides" },
+  // ── بروستد ──
+  { id: "br-1", name: "4 قطع بروستد",  price: 2.75,  category: "broasted", description: "بروستد + بطاطا + مايونيز + سلطة الذرة + خبز" },
+  { id: "br-2", name: "8 قطع بروستد",  price: 5.00,  category: "broasted", description: "بروستد + بطاطا + مايونيز + سلطة الذرة + خبز" },
+  { id: "br-3", name: "12 قطعة بروستد", price: 7.75, category: "broasted", description: "بروستد + بطاطا + مايونيز + سلطة الذرة + خبز" },
+  { id: "br-4", name: "16 قطعة بروستد", price: 10.00, category: "broasted", description: "بروستد + بطاطا + مايونيز + سلطة الذرة + خبز" },
+  { id: "br-5", name: "20 قطعة بروستد", price: 12.75, category: "broasted", description: "بروستد + بطاطا + مايونيز + سلطة الذرة + خبز" },
+
+  // ── جاج مشوي ──
+  { id: "gr-1", name: "نص دجاجة شواي", price: 2.75, category: "grilled", description: "بطاطا + مايونيز + مخلل + خبز + كاتشب" },
+  { id: "gr-2", name: "دجاجة شواي كاملة", price: 5.00, category: "grilled", description: "بطاطا + مايونيز + مخلل + خبز + كاتشب" },
+
+  // ── قلايات ──
+  { id: "fl-1", name: "مفركة",                   price: 1.00, category: "falaayat" },
+  { id: "fl-2", name: "متبل",                    price: 1.00, category: "falaayat" },
+  { id: "fl-3", name: "كيف",                     price: 1.50, category: "falaayat" },
+  { id: "fl-4", name: "بيض",                     price: 1.00, category: "falaayat" },
+  { id: "fl-5", name: "قلاية بندورة",             price: 1.00, category: "falaayat" },
+  { id: "fl-6", name: "قلاية بندورة مع الحامض",   price: 1.50, category: "falaayat" },
+  { id: "fl-7", name: "حمص مع لحمة",             price: 1.50, category: "falaayat" },
+  { id: "fl-8", name: "حمص مع شاورما",            price: 3.00, category: "falaayat" },
+
+  // ── حمص وفول ──
+  { id: "hm-1",  name: "علبة حمص صغيرة",   price: 0.50, category: "hummus" },
+  { id: "hm-2",  name: "علبة حمص كبيرة",   price: 1.00, category: "hummus" },
+  { id: "hm-3",  name: "علبة فول صغيرة",   price: 0.50, category: "hummus" },
+  { id: "hm-4",  name: "علبة فول كبيرة",   price: 1.00, category: "hummus" },
+  { id: "hm-5",  name: "علبة مسبحة صغيرة", price: 0.50, category: "hummus" },
+  { id: "hm-6",  name: "علبة مسبحة كبيرة", price: 1.00, category: "hummus" },
+  { id: "hm-7",  name: "علبة متبل صغيرة",  price: 0.50, category: "hummus" },
+  { id: "hm-8",  name: "علبة متبل كبيرة",  price: 1.00, category: "hummus" },
+  { id: "hm-9",  name: "حمص مع شاورما",    price: 3.00, category: "hummus" },
+  { id: "hm-10", name: "ساندويش فلافل",    price: 0.40, category: "hummus" },
+  { id: "hm-11", name: "ساندويش فلافل كعك", price: 0.60, category: "hummus" },
+
+  // ── معجنات ──
+  { id: "pg-1", name: "معجنات صغيرة (حبة)", price: 0.25, category: "pastries" },
+  { id: "pg-2", name: "كبة",                price: 0.25, category: "pastries" },
+  { id: "pg-3", name: "مسخن",               price: 0.35, category: "pastries" },
+  { id: "pg-4", name: "مناقيش زعتر",        price: 0.30, category: "pastries" },
+  { id: "pg-5", name: "مناقيش كبير",        price: 0.50, category: "pastries" },
+  { id: "pg-6", name: "بيتزا صغيرة",        price: 0.60, category: "pastries" },
+  { id: "pg-7", name: "رايس لحمة",          price: 0.60, category: "pastries" },
+
+  // ── مشروبات ──
+  { id: "dr-1", name: "عصير ماتريكس",     price: 0.30, category: "drinks" },
+  { id: "dr-2", name: "مياه معدنية صغيرة", price: 0.25, category: "drinks" },
+  { id: "dr-3", name: "مياه معدنية كبيرة", price: 0.35, category: "drinks" },
+
+  // ── إضافات ──
+  { id: "ex-1", name: "علبة بطاطا صغيرة", price: 0.60, category: "extras" },
+  { id: "ex-2", name: "علبة بطاطا كبيرة", price: 1.25, category: "extras" },
+  { id: "ex-3", name: "ساندويش بطاطا",    price: 0.60, category: "extras" },
+  { id: "ex-4", name: "علبة مايونيز",     price: 0.25, category: "extras" },
+  { id: "ex-5", name: "علبة مخلل",        price: 0.50, category: "extras" },
+  { id: "ex-6", name: "سلة ذرة",          price: 0.25, category: "extras" },
 ];
 
 export const restaurantInfo = {
