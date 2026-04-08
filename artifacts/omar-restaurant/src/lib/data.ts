@@ -109,7 +109,57 @@ export const restaurantInfo = {
   name: "مطاعم عمر الزواتي",
   tagline: "طعم ما بتنساه — شاورما أصيلة، وجبات شهية، وضيافة من القلب",
   whatsapp: "962781110900",
+  address: "الزرقاء - دوار الجيش، بجانب محامص أبو طافش",
   mapsLink: "https://maps.app.goo.gl/rPd4ienYKW178LwQ7",
   mapsEmbed: "https://www.google.com/maps?q=32.5568,35.8500&z=16&output=embed",
   logo: "https://d2xsxph8kpxj0f.cloudfront.net/310519663395851429/XyJBZ9rgRWdn39C6PvawGW/omar-logo_fc0d63a4.jpg",
 };
+
+export type Offer = {
+  id: string;
+  title: string;
+  description: string;
+  originalPrice?: number;
+  offerPrice: number;
+  badge?: string;
+  emoji: string;
+};
+
+export const offersData: Offer[] = [
+  {
+    id: "of-1",
+    title: "عرض العائلة",
+    description: "10 ساندويشات شاورما + علبتين بطاطا كبيرة + 4 مشروبات",
+    originalPrice: 16.5,
+    offerPrice: 13.0,
+    badge: "الأكثر طلباً",
+    emoji: "👨‍👩‍👧‍👦",
+  },
+  {
+    id: "of-2",
+    title: "وجبة الطالب",
+    description: "ساندويش شاورما زواتي + علبة بطاطا صغيرة + مشروب",
+    originalPrice: 2.6,
+    offerPrice: 2.0,
+    badge: "عرض خاص",
+    emoji: "🎓",
+  },
+  {
+    id: "of-3",
+    title: "عرض البروستد",
+    description: "6 قطع بروستد + علبة بطاطا كبيرة + صلصة",
+    originalPrice: 5.5,
+    offerPrice: 4.5,
+    badge: "توفير",
+    emoji: "🍗",
+  },
+  {
+    id: "of-4",
+    title: "عرض الدجاج المشوي",
+    description: "دجاجة مشوية كاملة + خبز + مقبلات",
+    originalPrice: 7.0,
+    offerPrice: 5.5,
+    badge: "جديد",
+    emoji: "🔥",
+  },
+];

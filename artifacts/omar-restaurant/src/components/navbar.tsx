@@ -19,8 +19,9 @@ export function Navbar() {
 
   const navLinks = [
     { name: "الرئيسية", href: "#hero" },
-    { name: "من نحن", href: "#about" },
+    { name: "العروض", href: "#offers" },
     { name: "قائمة الطعام", href: "#menu" },
+    { name: "من نحن", href: "#about" },
     { name: "الموقع", href: "#location" },
   ];
 

@@ -11,6 +11,7 @@ import { CartProvider } from "@/lib/cart-context";
 import { Navbar } from "@/components/navbar";
 import { HeroSection } from "@/components/hero-section";
 import { FeaturesSection } from "@/components/features-section";
+import { OffersSection } from "@/components/offers-section";
 import { MenuSection } from "@/components/menu-section";
 import { AboutSection } from "@/components/about-section";
 import { ReservationSection } from "@/components/reservation-section";
@@ -28,6 +29,7 @@ function Home() {
       <main className="flex-1">
         <HeroSection />
         <FeaturesSection />
+        <OffersSection />
         <MenuSection />
         <AboutSection />
         <ReservationSection />

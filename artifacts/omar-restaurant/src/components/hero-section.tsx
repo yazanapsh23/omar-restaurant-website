@@ -19,8 +19,7 @@ export function HeroSection() {
         <img
           src="/images/hero.jpg"
           alt="شاورما عمر الزواتي على نار الحطب"
-          className="w-full h-full object-cover scale-105 animate-out zoom-out duration-10000"
-          style={{ transformOrigin: "center" }}
+          className="w-full h-full object-cover"
         />
       </div>
 
