@@ -17,8 +17,8 @@ export function HeroSection() {
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-background/30 z-10" />
         <div className="absolute inset-0 bg-black/40 z-10" /> {/* Extra dark overlay for text contrast */}
         <img
-          src="/images/hero.png"
-          alt="Shawarma grilling on wood fire"
+          src="/images/hero.jpg"
+          alt="شاورما عمر الزواتي على نار الحطب"
           className="w-full h-full object-cover scale-105 animate-out zoom-out duration-10000"
           style={{ transformOrigin: "center" }}
         />

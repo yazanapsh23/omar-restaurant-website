@@ -20,8 +20,8 @@ export function AboutSection() {
             <div className="space-y-4 relative z-10 mt-8">
               <div className="aspect-[4/5] rounded-2xl overflow-hidden shadow-lg border-4 border-white">
                 <img 
-                  src="/images/shawarma.png" 
-                  alt="Shawarma plate" 
+                  src="/images/grilled-chicken.jpg" 
+                  alt="دجاج مشوي" 
                   className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
                 />
               </div>
@@ -30,15 +30,15 @@ export function AboutSection() {
             <div className="space-y-4 relative z-10">
               <div className="aspect-[4/5] rounded-2xl overflow-hidden shadow-lg border-4 border-white">
                 <img 
-                  src="/images/broasted.png" 
-                  alt="Broasted chicken" 
+                  src="/images/pastries.jpg" 
+                  alt="معجنات طازجة" 
                   className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
                 />
               </div>
               <div className="aspect-square rounded-2xl overflow-hidden shadow-lg border-4 border-white">
                 <img 
-                  src="/images/mixed-grill.png" 
-                  alt="Mixed grill" 
+                  src="/images/hero.jpg" 
+                  alt="شاورما على الحطب" 
                   className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
                 />
               </div>
