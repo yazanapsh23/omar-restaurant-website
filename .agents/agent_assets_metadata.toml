@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "YmX5DhfG0g3Vous70ROGe"
+uri = "file://artifacts/omar-restaurant/public/images/hero.png"
+type = "image"
+title = "Hero background shawarma on wood fire grill"
+
+[[generated]]
+id = "eIXACuSKVfREtQ4Wfu-fN"
+uri = "file://artifacts/omar-restaurant/public/images/shawarma.png"
+type = "image"
+title = "Arabic shawarma plate"
+
+[[generated]]
+id = "_3DCwX43yHKgyqLQ9PrtK"
+uri = "file://artifacts/omar-restaurant/public/images/broasted.png"
+type = "image"
+title = "Crispy broasted chicken"
+
+[[generated]]
+id = "-FzJS3l0hj8YLWPd_SP-P"
+uri = "file://artifacts/omar-restaurant/public/images/mixed-grill.png"
+type = "image"
+title = "Arabic mixed grill"
