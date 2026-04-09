@@ -62,10 +62,10 @@ export const menuData: MenuItem[] = [
   // ── قلايات ──
   { id: "fl-1", name: "مفركة",                   price: 1.00, category: "falaayat" },
   { id: "fl-2", name: "متبل",                    price: 1.00, category: "falaayat" },
-  { id: "fl-3", name: "كيف",                     price: 1.50, category: "falaayat" },
+  { id: "fl-3", name: "كبده",                     price: 1.50, category: "falaayat" },
   { id: "fl-4", name: "بيض",                     price: 1.00, category: "falaayat" },
   { id: "fl-5", name: "قلاية بندورة",             price: 1.00, category: "falaayat" },
-  { id: "fl-6", name: "قلاية بندورة مع الحامض",   price: 1.50, category: "falaayat" },
+  { id: "fl-6", name: "قلاية بندورة مع لحمة",      price: 1.50, category: "falaayat" },
   { id: "fl-7", name: "حمص مع لحمة",             price: 1.50, category: "falaayat" },
   { id: "fl-8", name: "حمص مع شاورما",            price: 3.00, category: "falaayat" },
 
@@ -89,7 +89,7 @@ export const menuData: MenuItem[] = [
   { id: "pg-4", name: "مناقيش زعتر",        price: 0.30, category: "pastries" },
   { id: "pg-5", name: "مناقيش كبير",        price: 0.50, category: "pastries" },
   { id: "pg-6", name: "بيتزا صغيرة",        price: 0.60, category: "pastries" },
-  { id: "pg-7", name: "رايس لحمة",          price: 0.60, category: "pastries" },
+  { id: "pg-7", name: "عرايس لحمة",         price: 0.60, category: "pastries" },
 
   // ── مشروبات ──
   { id: "dr-1", name: "عصير ماتريكس",     price: 0.30, category: "drinks" },
