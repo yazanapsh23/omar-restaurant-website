@@ -156,7 +156,12 @@ export function CartDrawer() {
             <h3 className="text-xl font-bold text-foreground mb-2">سلتك فارغة</h3>
             <p className="text-muted-foreground mb-6">أضف بعض الأطباق الشهية لطلبك الآن!</p>
             <button
-              onClick={() => setIsCartOpen(false)}
+              onClick={() => {
+                setIsCartOpen(false);
+                setTimeout(() => {
+                  document.getElementById("menu")?.scrollIntoView({ behavior: "smooth" });
+                }, 150);
+              }}
               className="px-6 py-3 bg-primary text-primary-foreground rounded-full font-bold hover:bg-primary/90 transition-colors"
             >
               تصفح قائمة الطعام
