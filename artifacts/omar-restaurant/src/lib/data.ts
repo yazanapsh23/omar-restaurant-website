@@ -11,7 +11,7 @@ export const menuCategories = [
   { id: "snack", name: "سناك" },
   { id: "zawati", name: "وجبات الذوات" },
   { id: "broasted", name: "بروستد" },
-  { id: "grilled", name: "جاج مشوي" },
+  { id: "grilled", name: "دجاج مشوي" },
   { id: "falaayat", name: "قلايات" },
   { id: "hummus", name: "حمص وفول" },
   { id: "pastries", name: "معجنات" },
@@ -49,25 +49,25 @@ export const menuData: MenuItem[] = [
   { id: "zw-2", name: "وجبة زواتي دبل",  price: 3.50, category: "zawati" },
 
   // ── بروستد ──
-  { id: "br-1", name: "4 قطع بروستد",  price: 2.75,  category: "broasted", description: "بروستد + بطاطا + مايونيز + سلطة الذرة + خبز" },
-  { id: "br-2", name: "8 قطع بروستد",  price: 5.00,  category: "broasted", description: "بروستد + بطاطا + مايونيز + سلطة الذرة + خبز" },
-  { id: "br-3", name: "12 قطعة بروستد", price: 7.75, category: "broasted", description: "بروستد + بطاطا + مايونيز + سلطة الذرة + خبز" },
-  { id: "br-4", name: "16 قطعة بروستد", price: 10.00, category: "broasted", description: "بروستد + بطاطا + مايونيز + سلطة الذرة + خبز" },
-  { id: "br-5", name: "20 قطعة بروستد", price: 12.75, category: "broasted", description: "بروستد + بطاطا + مايونيز + سلطة الذرة + خبز" },
+  { id: "br-1", name: "4 قطع بروستد",    price: 2.75,  category: "broasted", description: "بروستد + بطاطا + مايونيز + سلطة الذرة + خبز" },
+  { id: "br-2", name: "8 قطع بروستد",    price: 5.00,  category: "broasted", description: "بروستد + بطاطا + مايونيز + سلطة الذرة + خبز" },
+  { id: "br-3", name: "12 قطعة بروستد",  price: 7.75,  category: "broasted", description: "بروستد + بطاطا + مايونيز + سلطة الذرة + خبز" },
+  { id: "br-4", name: "16 قطعة بروستد",  price: 10.00, category: "broasted", description: "بروستد + بطاطا + مايونيز + سلطة الذرة + خبز" },
+  { id: "br-5", name: "20 قطعة بروستد",  price: 12.75, category: "broasted", description: "بروستد + بطاطا + مايونيز + سلطة الذرة + خبز" },
 
-  // ── جاج مشوي ──
-  { id: "gr-1", name: "نص دجاجة شواي", price: 2.75, category: "grilled", description: "بطاطا + مايونيز + مخلل + خبز + كاتشب" },
-  { id: "gr-2", name: "دجاجة شواي كاملة", price: 5.00, category: "grilled", description: "بطاطا + مايونيز + مخلل + خبز + كاتشب" },
+  // ── دجاج مشوي ──
+  { id: "gr-1", name: "نص دجاجة شواي",      price: 2.75, category: "grilled", description: "بطاطا + مايونيز + مخلل + خبز + كاتشب" },
+  { id: "gr-2", name: "دجاجة شواي كاملة",   price: 5.00, category: "grilled", description: "بطاطا + مايونيز + مخلل + خبز + كاتشب" },
 
   // ── قلايات ──
   { id: "fl-1", name: "مفركة",                   price: 1.00, category: "falaayat" },
   { id: "fl-2", name: "متبل",                    price: 1.00, category: "falaayat" },
-  { id: "fl-3", name: "كبده",                     price: 1.50, category: "falaayat" },
+  { id: "fl-3", name: "كبده",                    price: 1.50, category: "falaayat" },
   { id: "fl-4", name: "بيض",                     price: 1.00, category: "falaayat" },
-  { id: "fl-5", name: "قلاية بندورة",             price: 1.00, category: "falaayat" },
-  { id: "fl-6", name: "قلاية بندورة مع لحمة",      price: 1.50, category: "falaayat" },
-  { id: "fl-7", name: "حمص مع لحمة",             price: 1.50, category: "falaayat" },
-  { id: "fl-8", name: "حمص مع شاورما",            price: 3.00, category: "falaayat" },
+  { id: "fl-5", name: "قلاية بندورة",            price: 1.00, category: "falaayat" },
+  { id: "fl-6", name: "قلاية بندورة مع لحمة",   price: 1.50, category: "falaayat" },
+  { id: "fl-7", name: "حمص مع لحمة",            price: 1.50, category: "falaayat" },
+  { id: "fl-8", name: "حمص مع شاورما",           price: 3.00, category: "falaayat" },
 
   // ── حمص وفول ──
   { id: "hm-1",  name: "علبة حمص صغيرة",   price: 0.50, category: "hummus" },
@@ -92,7 +92,7 @@ export const menuData: MenuItem[] = [
   { id: "pg-7", name: "عرايس لحمة",         price: 0.60, category: "pastries" },
 
   // ── مشروبات ──
-  { id: "dr-1", name: "عصير ماتريكس",     price: 0.30, category: "drinks" },
+  { id: "dr-1", name: "عصير ماتريكس",      price: 0.30, category: "drinks" },
   { id: "dr-2", name: "مياه معدنية صغيرة", price: 0.25, category: "drinks" },
   { id: "dr-3", name: "مياه معدنية كبيرة", price: 0.35, category: "drinks" },
 
@@ -102,7 +102,7 @@ export const menuData: MenuItem[] = [
   { id: "ex-3", name: "ساندويش بطاطا",    price: 0.60, category: "extras" },
   { id: "ex-4", name: "علبة مايونيز",     price: 0.25, category: "extras" },
   { id: "ex-5", name: "علبة مخلل",        price: 0.50, category: "extras" },
-  { id: "ex-6", name: "سلة ذرة",          price: 0.25, category: "extras" },
+  { id: "ex-6", name: "سلطة الذرة",       price: 0.25, category: "extras" },
 ];
 
 export const restaurantInfo = {
@@ -110,10 +110,84 @@ export const restaurantInfo = {
   tagline: "طعم ما بتنساه — شاورما أصيلة، وجبات شهية، وضيافة من القلب",
   whatsapp: "962781110900",
   address: "الزرقاء - دوار الجيش، بجانب محامص أبو طافش",
+  workingHours: "5:00 صباحاً — 2:00 فجراً (يومياً)",
   mapsLink: "https://maps.app.goo.gl/rPd4ienYKW178LwQ7",
   mapsEmbed: "https://www.google.com/maps?q=32.5568,35.8500&z=16&output=embed",
   logo: "https://d2xsxph8kpxj0f.cloudfront.net/310519663395851429/XyJBZ9rgRWdn39C6PvawGW/omar-logo_fc0d63a4.jpg",
 };
+
+export type DeliveryZone = {
+  id: string;
+  areas: string[];
+  fee: number;
+};
+
+export const deliveryZones: DeliveryZone[] = [
+  {
+    id: "z1",
+    fee: 1.00,
+    areas: [
+      "دوار الجيش", "المدينة الجديدة", "الزرقاء المركز", "الحي الغربي",
+      "الحي الشرقي", "شارع الأمير محمد", "المنطقة الصناعية",
+    ],
+  },
+  {
+    id: "z2",
+    fee: 1.50,
+    areas: [
+      "الهاشمية", "ضاحية الرشيد", "الزرقاء الجديدة", "البتراوي",
+      "الجاردنز", "حي النزهة",
+    ],
+  },
+  {
+    id: "z3",
+    fee: 2.00,
+    areas: [
+      "الرصيفة", "خربة السوق", "عين الباشا", "ماركا",
+      "الطابق", "ضاحية الأمير حسن",
+    ],
+  },
+  {
+    id: "z4",
+    fee: 2.50,
+    areas: [
+      "شارع المطار", "الجويدة", "أبو نصير", "طارق",
+      "الجاحية", "القويسمة",
+    ],
+  },
+  {
+    id: "z5",
+    fee: 3.00,
+    areas: [
+      "الطبربور", "مرج الحمام", "الجبيهة", "تلاع العلي",
+      "أم أذينة", "الأشرفية",
+    ],
+  },
+  {
+    id: "z6",
+    fee: 3.50,
+    areas: [
+      "الصويفية", "دير غبار", "أم السماق", "اليرموك",
+      "الرابية", "ضاحية الروضة",
+    ],
+  },
+  {
+    id: "z7",
+    fee: 4.00,
+    areas: [
+      "عبدون", "مكة", "خلدا", "شميساني",
+      "وسط البلد", "جبل عمان",
+    ],
+  },
+  {
+    id: "z8",
+    fee: 5.00,
+    areas: [
+      "السلط", "جرش", "عجلون", "الكرك",
+      "المفرق", "العقبة",
+    ],
+  },
+];
 
 export type Offer = {
   id: string;
@@ -127,39 +201,12 @@ export type Offer = {
 
 export const offersData: Offer[] = [
   {
-    id: "of-1",
-    title: "عرض العائلة",
-    description: "10 ساندويشات شاورما + علبتين بطاطا كبيرة + 4 مشروبات",
-    originalPrice: 16.5,
-    offerPrice: 13.0,
-    badge: "الأكثر طلباً",
-    emoji: "👨‍👩‍👧‍👦",
-  },
-  {
-    id: "of-2",
-    title: "وجبة الطالب",
-    description: "ساندويش شاورما زواتي + علبة بطاطا صغيرة + مشروب",
-    originalPrice: 2.6,
-    offerPrice: 2.0,
-    badge: "عرض خاص",
-    emoji: "🎓",
-  },
-  {
     id: "of-3",
     title: "عرض البروستد",
     description: "6 قطع بروستد + علبة بطاطا كبيرة + صلصة",
     originalPrice: 5.5,
     offerPrice: 4.5,
-    badge: "توفير",
+    badge: "عرض خاص",
     emoji: "🍗",
-  },
-  {
-    id: "of-4",
-    title: "عرض الدجاج المشوي",
-    description: "دجاجة مشوية كاملة + خبز + مقبلات",
-    originalPrice: 7.0,
-    offerPrice: 5.5,
-    badge: "جديد",
-    emoji: "🔥",
   },
 ];

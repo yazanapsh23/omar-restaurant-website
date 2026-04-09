@@ -24,8 +24,7 @@ export function LocationSection() {
                 <div>
                   <h5 className="font-bold text-lg mb-1">العنوان</h5>
                   <p className="text-primary-foreground/80 leading-relaxed">
-                    الأردن<br />
-                    عمان
+                    {restaurantInfo.address}
                   </p>
                 </div>
               </div>
@@ -51,8 +50,7 @@ export function LocationSection() {
                 <div>
                   <h5 className="font-bold text-lg mb-1">ساعات العمل</h5>
                   <p className="text-primary-foreground/80">
-                    يومياً<br />
-                    11:00 صباحاً - 2:00 فجراً
+                    {restaurantInfo.workingHours}
                   </p>
                 </div>
               </div>

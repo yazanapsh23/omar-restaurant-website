@@ -63,7 +63,8 @@ export function Footer() {
                 <span>الهاتف:</span>
                 <span className="dir-ltr text-white font-medium">{restaurantInfo.whatsapp}</span>
               </li>
-              <li>عمان، الأردن</li>
+              <li className="leading-relaxed">{restaurantInfo.address}</li>
+              <li className="text-secondary font-medium">{restaurantInfo.workingHours}</li>
             </ul>
           </div>
         </div>

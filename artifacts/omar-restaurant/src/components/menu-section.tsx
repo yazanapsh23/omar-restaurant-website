@@ -26,56 +26,63 @@ export function MenuSection() {
           <div className="w-24 h-1.5 bg-secondary mx-auto rounded-full" />
         </div>
 
-        {/* Category Tabs */}
-        <div className="flex overflow-x-auto hide-scrollbar gap-2 mb-10 pb-4 justify-center">
-          {menuCategories.map((category) => (
-            <button
-              key={category.id}
-              onClick={() => setActiveCategory(category.id)}
-              className={`whitespace-nowrap px-6 py-3 rounded-full text-sm md:text-base font-bold transition-all duration-300 ${
-                activeCategory === category.id
-                  ? "bg-primary text-primary-foreground shadow-md scale-105"
-                  : "bg-card text-muted-foreground hover:bg-muted hover:text-foreground border border-border"
-              }`}
-            >
-              {category.name}
-            </button>
-          ))}
+        {/* Category Tabs — scrollable on mobile */}
+        <div className="relative mb-10">
+          <div className="flex overflow-x-auto gap-2 pb-2 snap-x snap-mandatory"
+            style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}>
+            {menuCategories.map((category) => (
+              <button
+                key={category.id}
+                onClick={() => setActiveCategory(category.id)}
+                className={`snap-start shrink-0 whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 ${
+                  activeCategory === category.id
+                    ? "bg-primary text-primary-foreground shadow-md"
+                    : "bg-card text-muted-foreground hover:bg-muted hover:text-foreground border border-border"
+                }`}
+              >
+                {category.name}
+              </button>
+            ))}
+          </div>
+          {/* fade hint on mobile */}
+          <div className="pointer-events-none absolute top-0 left-0 h-full w-8 bg-gradient-to-r from-background to-transparent md:hidden" />
         </div>
 
         {/* Menu Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 animate-in fade-in slide-in-from-bottom-8 duration-700">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 animate-in fade-in slide-in-from-bottom-8 duration-700">
           {filteredMenu.map((item) => {
             const quantity = getItemQuantity(item.id);
             return (
               <div
                 key={item.id}
-                className="bg-card rounded-2xl p-6 border border-card-border shadow-sm hover:shadow-md transition-all duration-300 hover:border-primary/20 group flex flex-col justify-between h-full"
+                className="bg-card rounded-2xl p-4 sm:p-5 border border-card-border shadow-sm hover:shadow-md transition-all duration-300 hover:border-primary/20 group flex flex-col justify-between"
               >
-                <div className="flex justify-between items-start mb-4">
-                  <div>
-                    <h4 className="text-xl font-bold text-foreground group-hover:text-primary transition-colors">
+                <div className="flex justify-between items-start gap-3 mb-3">
+                  <div className="flex-1 min-w-0">
+                    <h4 className="text-base sm:text-lg font-bold text-foreground group-hover:text-primary transition-colors leading-snug">
                       {item.name}
                     </h4>
                     {item.description && (
-                      <p className="text-xs text-muted-foreground mt-1 leading-relaxed">{item.description}</p>
+                      <p className="text-xs text-muted-foreground mt-1 leading-relaxed line-clamp-2">
+                        {item.description}
+                      </p>
                     )}
                   </div>
-                  <span className="text-lg font-black text-secondary whitespace-nowrap ms-4">
+                  <span className="text-base font-black text-secondary whitespace-nowrap shrink-0">
                     {item.price.toFixed(2)} د.أ
                   </span>
                 </div>
 
-                <div className="mt-6 flex items-center justify-between border-t border-border pt-4">
+                <div className="flex items-center border-t border-border pt-3 mt-1">
                   {quantity > 0 ? (
-                    <div className="flex items-center gap-3 bg-muted rounded-full p-1">
+                    <div className="flex items-center gap-3 bg-muted rounded-full p-1 w-full justify-center">
                       <button
                         onClick={() => updateQuantity(item.id, quantity - 1)}
                         className="w-8 h-8 flex items-center justify-center rounded-full bg-background shadow-sm hover:bg-destructive hover:text-destructive-foreground transition-colors"
                       >
                         <Minus className="w-4 h-4" />
                       </button>
-                      <span className="font-bold w-4 text-center">{quantity}</span>
+                      <span className="font-bold w-6 text-center">{quantity}</span>
                       <button
                         onClick={() => updateQuantity(item.id, quantity + 1)}
                         className="w-8 h-8 flex items-center justify-center rounded-full bg-background shadow-sm hover:bg-primary hover:text-primary-foreground transition-colors"
@@ -86,7 +93,7 @@ export function MenuSection() {
                   ) : (
                     <button
                       onClick={() => addItem(item)}
-                      className="flex items-center justify-center gap-2 bg-primary/10 hover:bg-primary text-primary hover:text-primary-foreground px-4 py-2 rounded-full font-bold transition-colors w-full group/btn"
+                      className="flex items-center justify-center gap-2 bg-primary/10 hover:bg-primary text-primary hover:text-primary-foreground px-4 py-2.5 rounded-full font-bold transition-colors w-full text-sm group/btn"
                     >
                       <Plus className="w-4 h-4 group-hover/btn:rotate-90 transition-transform" />
                       إضافة للطلب
